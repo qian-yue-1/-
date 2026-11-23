@@ -1,0 +1,38 @@
+record_id,entry_name_as_read,entry_kind,decade_anchor,exact_year,genre_as_read,dfw_relation,source_status,confidence_note
+TV001,Lucy ed io,TV_program,,,,,image_transcription,名称按图面意大利语转录；原始英文片名与年份待核实
+TV002,Four Star Revue,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV003,Make Room for Daddy,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV004,Papà,TV_program,,,,,image_transcription,图面文字可能为意大利语译名；原名待核实
+TV005,The Honeymooners,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV006,Il carissimo Billy,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV007,The Many Loves of Dobie Gillis,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV008,Route 66,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV009,La parola d'ordine,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV010,The Lucy Show,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV011,The Fugitive,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV012,General Hospital,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV013,Vita da strega,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV014,Dynasty,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV015,Casa Keaton,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV016,Charlie's Angels,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV017,Benson,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV018,Magnun P.I.,TV_program,,,,,image_transcription,疑似 Magnum P.I.；图中文字待高清核实
+TV019,The A-Team,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV020,Miami Vice,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV021,La signora in giallo,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV022,The X-Files,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV023,Friends,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV024,ER Medici in prima linea,TV_program,,,,,image_transcription,图面意大利语名称；原始片名待核实
+TV025,Seinfeld,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV026,The Simpsons,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV027,South Park,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV028,The Sopranos,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV029,Lost in Space,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+TV030,Star Trek,TV_program,,,,,image_transcription,节目名可辨识；年份待核实
+DFW001,D. F. Wallace television-related annotation,commentary_node,,,,,image_transcription,图中可见多处 D. F. Wallace 注释；具体文章／年份／对应节点待核实
+DECADE001,1950,decade_anchor,1950s,,,,image_transcription,图面可见年代锚点
+DECADE002,1960,decade_anchor,1960s,,,,image_transcription,图面可见年代锚点
+DECADE003,1970,decade_anchor,1970s,,,,image_transcription,图面可见年代锚点
+DECADE004,1980,decade_anchor,1980s,,,,image_transcription,图面可见年代锚点
+DECADE005,1990,decade_anchor,1990s,,,,image_transcription,图面可见年代锚点
+DECADE006,2000,decade_anchor,2000s,,,,image_transcription,图面可见年代锚点
