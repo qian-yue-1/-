@@ -1,0 +1,18 @@
+record_id,person_name_as_read,record_type,time_value,radial_position,angular_track,marker_style,source_status,confidence_note
+P01,M. V. Llosa,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P02,D. Lessing,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P03,O. Pamuk,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P04,V. S. Naipaul,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P05,J. Saramago,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P06,S. Heaney,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P07,J. M. Coetzee,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P08,D. Walcott,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P09,N. Gordimer,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P10,G. Grass,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P11,C. Cela,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P12,N. Mahfuz,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P13,E. Canetti,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P14,E. Wiesel,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P15,I. Levis,作家标签,,,,,image_transcription,姓名缩写与拼写待核实
+P16,M. Moravia,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
+P17,I. Calvino,作家标签,,,,,image_transcription,低分辨率转录；姓名拼写待原刊核实
