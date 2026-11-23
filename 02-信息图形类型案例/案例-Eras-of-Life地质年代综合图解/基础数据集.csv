@@ -1,0 +1,13 @@
+record_id,module_id,position,observed_content,information_role,temporal_relation,visual_encoding,transcription_status,confidence,verification_note
+EL001,M01,top,"Eras of Life; Geological Time Scale",title,"whole timeline","script title and subtitle",readable,high,"标题可辨；作者与出版信息未见"
+EL002,M02,top-left,"地层剖面／地质层示意图",geological_context,"whole timeline","立体分层块体插画",visual_observation,medium,"用于说明地层概念；图中标签不可读"
+EL003,M03,left-column,"多种单体化石或古生物形态图",fossil_catalog,"period-linked likely","纵向图像条目与短文字",partial,medium,"具体物种名称及精确时期对应关系待核实"
+EL004,M04,left-center,"多色时期说明文本框",period_description,"one block per period likely","按时期分组的彩色文本栏",partial,medium,"文本过小无法可靠转录"
+EL005,M05,center,"多条横向古生态场景全景插画",paleoenvironment_and_life,"ordered geological periods","横向连续场景带",visual_observation,high,"呈现海洋、陆地、植被及动物群落；不是数量统计"
+EL006,M06,right-center,"浅色底的线描形态／结构小图框",morphology_diagrams,"period-associated likely","线描图、轮廓图与小标签",partial,medium,"具体结构名称及对应时期待核实"
+EL007,M07,right,"多枚蓝色圆形地球／古大陆图",paleogeography,"different geological time slices","圆形地球图、黄色陆块与蓝色海洋",visual_observation,high,"具体年代节点、地图投影和数据来源待核实"
+EL008,M08,right-edge,"各时期代表性动物复原图及文字",animal_examples,"period-associated likely","单体动物插画与短说明",partial,medium,"物种名称无法由当前分辨率确认"
+EL009,M09,bottom,"多个脊椎动物头骨图像",comparative_anatomy,"evolutionary comparison","并置头骨形态图",visual_observation,high,"具体分类和物种名称待核实"
+EL010,M10,background,"深绿色／近黑色底色",visual_hierarchy,"whole timeline","统一底色衬托彩色模块",readable,high,"建立海报整体视觉统一性"
+EL011,M11,layout,"纵向排列的多个地质年代横向分带",timeline_structure,"chronological sequence","横向分隔带与纵向模块对齐",visual_observation,high,"分期数量可见；各期确切名称及高度比例待高清图确认"
+EL012,M12,layout,"左侧化石、中央场景、右侧地图与动物、底部头骨",cross_module_architecture,"cross-referenced to periods","多栏矩阵式版面",visual_observation,high,"体现时间主轴与多侧栏证据模块"
