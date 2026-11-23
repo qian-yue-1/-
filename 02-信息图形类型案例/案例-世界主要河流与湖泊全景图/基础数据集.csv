@@ -1,0 +1,12 @@
+record_id,object_type,visible_label,continent,visual_encoding,index_id,measured_value,unit,source_status,confidence,notes
+GEO-001,title,PANORAMIC PLAN OF THE PRINCIPAL RIVERS AND LAKES,,,,,,visible_in_image,high,标题可辨认；作者年代及出版信息未知
+GEO-002,continent,EUROPE,,,,,,visible_in_image,high,底部洲别标签
+GEO-003,continent,ASIA,,,,,,visible_in_image,high,底部洲别标签
+GEO-004,continent,AFRICA,,,,,,visible_in_image,high,底部洲别标签
+GEO-005,continent,AMERICA,,,,,,visible_in_image,high,底部洲别标签
+GEO-006,river,river network lines,,,,,,visual_observation,high,中央纵向蜿蜒线条代表河流；具体河名需高清目录转录
+GEO-007,lake,lake outlines,,,,,,visual_observation,high,左右两侧蓝色不规则水体轮廓代表湖泊；面积是否按比例未知
+GEO-008,legend,indexed river and lake lists,,,,,,visual_observation,high,底部目录通过编号与图形对象关联
+GEO-009,scale,side marginal graduations,,,,,,needs_verification,low,两侧存在刻度样标记；单位与是否为长度比例尺待核实
+GEO-010,encoding,river path length,,,,,,inference,medium,河流线的纵向延伸可能表达长度；需原图图例和数据口径确认
+GEO-011,encoding,lake area,,,,,,unknown,low,不将湖泊轮廓面积直接视为定量编码
