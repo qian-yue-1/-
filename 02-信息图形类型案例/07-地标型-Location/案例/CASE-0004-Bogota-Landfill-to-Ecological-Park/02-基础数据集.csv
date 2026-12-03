@@ -1,0 +1,7 @@
+record_id,entity_type,entity_name,location,attribute_or_relation,evidence_status,notes
+L1-001,project,landfill-to-ecological-park,Ciudad Bolívar; Bogotá; Colombia,site transformation,visible,title and context visible
+L1-002,spatial_zone,intervention_zone_1,Ciudad Bolívar,zone shown on site map,graphic_observation,label unreadable
+L1-003,spatial_zone,intervention_zone_2,Ciudad Bolívar,zone shown on site map,graphic_observation,label unreadable
+L1-004,route,circulation_network,Ciudad Bolívar,paths and connections,graphic_observation,route function pending legend
+L1-005,indicator,social_and_population_metrics,Bogotá,quantitative indicators shown,partial,numbers not transcribed
+L1-006,phase,site_transformation,Ciudad Bolívar,historical change and intervention,partial,dates not legible

@@ -1,0 +1,7 @@
+record_id,scale_level,scale_label,associated_content,evidence_status,notes
+L1-001,1,Individual,mushroom specimen,visible,individual scale
+L1-002,2,community,mushroom community,visible,community scale
+L1-003,3,city,urban ecological context,visible,city scale
+L1-004,4,society,mushrooms in society and culture,visible,society scale
+L1-005,na,habitat,Mountain; Meadow; Forest,visible,habitat examples
+L1-006,na,human_history,dated historical figures and events,partial,exact dates require verification

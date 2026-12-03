@@ -1,0 +1,7 @@
+record_id,stage_id,stage_name,stage_order,evidence_status,notes
+L1-001,seed_preparation,种子处理,1,visible,seed treatment illustrations
+L1-002,sowing,播种,2,visible,sowing methods and techniques
+L1-003,field_management,田间管理,3,visible,field management node
+L1-004,crop_growth,作物生长,4,partial,stage inferred from context
+L1-005,harvest,收获,5,partial,harvest illustration
+L1-006,processing_transport,加工与流通,6,partial,processing and transport icons

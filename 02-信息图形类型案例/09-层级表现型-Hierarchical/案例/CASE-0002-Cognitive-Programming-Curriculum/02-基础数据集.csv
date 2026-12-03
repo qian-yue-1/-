@@ -1,0 +1,9 @@
+record_id,section,entity,relation_type,level_or_order,evidence_status,notes
+L1-001,ontology,knowledge_domains,hierarchy,domain,visible,cognitive technological psychological methodological practical
+L1-002,ontology,course_modules,contains,module,visible,module nodes and edges
+L1-003,ontology,prerequisite_links,prerequisite,between_modules,visible,directional links
+L1-004,ontology,corequisite_links,corequisite,between_modules,visible,distinct relation style
+L1-005,learning_path,entry_to_exit,sequence,ordered_path,visible,required and optional routes
+L1-006,course_architecture,learning_levels,hierarchy,basic_intermediate_advanced,visible,building encodes progression
+L1-007,syllabus,topic_clusters,categorization,cluster,visible,topic clusters
+L1-008,instruction,weekly_sequence,sequence,week_1_to_week_6,visible,six instructional stages

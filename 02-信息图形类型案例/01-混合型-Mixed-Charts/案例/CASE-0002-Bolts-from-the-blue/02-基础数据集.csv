@@ -1,0 +1,5 @@
+record_id,storm_day,time_of_day,lightning_type,location,activity_value,evidence_status,notes
+L1-001,July 9,not_fully_legible,cloud_to_ground,Hong Kong,not_transcribed,graphic_observation,radial time series visible
+L1-002,July 9,not_fully_legible,cloud_to_cloud,Hong Kong,not_transcribed,graphic_observation,blue and purple series visible
+L1-003,August 9,not_fully_legible,cloud_to_ground,Hong Kong,not_transcribed,graphic_observation,second storm day
+L1-004,August 9,not_fully_legible,cloud_to_cloud,Hong Kong,not_transcribed,graphic_observation,exact counts unavailable
