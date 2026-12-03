@@ -1,0 +1,10 @@
+record_id,section,entity_type,label,evidence_status,notes
+FS-001,团扇简介,knowledge_section,团扇简介,图面转录,正文细节不逐字转录
+FS-002,地区分布,map_section,地区分布,图面转录,具体区域文字待核
+FS-003,制作工艺,process_section,制作工艺,图面转录,圆形步骤示意
+FS-004,历史发展,timeline_section,历史发展,图面转录,年代不可辨
+FS-005,团扇结构,structure_section,团扇结构,图面转录,部件名称部分可辨
+FS-006,喜爱程度,chart_section,喜爱程度,图面转录,数值不可辨
+FS-007,扇面形状,catalog_section,扇面形状,图面转录,多种形状示例
+FS-008,团扇种类,catalog_section,团扇种类,图面转录,多种扇面图例
+FS-009,应用场景,application_section,应用场景,图面转录,人物场景插画

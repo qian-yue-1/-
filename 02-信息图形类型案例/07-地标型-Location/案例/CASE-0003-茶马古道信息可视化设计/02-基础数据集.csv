@@ -1,0 +1,7 @@
+record_id,record_type,label,group_name,evidence_status,notes
+TM-001,route,茶马古道路线,路线系统,图面转录,示意路线非GPS轨迹
+TM-002,region,古道区域分布,空间区域,图面转录,具体行政区边界待核
+TM-003,process,茶贸流程,流程模块,图面转录,分格流程未逐字识别
+TM-004,category,交易物资,物资类别,图面转录,图面可见马匹/皮革/茶叶等图符
+TM-005,story,传奇故事,故事模块,图面转录,故事文本待核
+TM-006,diagram,古道主题环形图,主题结构,图面转录,环带含义/数值待核
