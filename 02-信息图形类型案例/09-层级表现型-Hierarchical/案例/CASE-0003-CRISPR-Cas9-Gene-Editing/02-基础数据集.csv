@@ -1,0 +1,14 @@
+record_id,section,item,sequence,evidence_status
+CR-001,concept,CRISPR-Cas9,,visible_text
+CR-002,core_component,Guide RNA,,visible_text
+CR-003,core_component,Cas9,,visible_text
+CR-004,core_component,Target DNA,,visible_text
+CR-005,mechanism,Target Recognition,1,visible_text
+CR-006,mechanism,DNA Cutting,2,visible_text
+CR-007,mechanism,Cellular Repair,3,visible_text
+CR-008,repair_outcome,NHEJ,,visible_text
+CR-009,repair_outcome,HDR,,visible_text
+CR-010,challenges,Off-target Effects,,visible_text
+CR-011,challenges,Delivery,,visible_text
+CR-012,challenges,Ethics,,visible_text
+CR-013,challenges,Regulation,,visible_text
