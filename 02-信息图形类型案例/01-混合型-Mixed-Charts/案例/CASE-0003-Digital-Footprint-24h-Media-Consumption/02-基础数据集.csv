@@ -1,0 +1,3 @@
+record_id,time_slot,hour_index,platform_name,device_type,content_category,share_value,evidence_status
+DF-001,全天,,待核,待核,待核,,visual_structure_only
+DF-002,日内时段,0-23,待核,待核,待核,,time_axis_visible
