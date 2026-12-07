@@ -1,0 +1,5 @@
+record_id,section,content_unit,visual_form,evidence_status
+LS-001,主题引入,听海主题与设计说明,text_block,visible_layout
+LS-002,作品展示,海洋主题信息图组,thumbnail_grid,visible_layout
+LS-003,作品展示,专题图表与地图,charts_and_maps,visible_layout
+LS-004,设计应用,周边/应用展示,application_gallery,visible_layout
