@@ -1,0 +1,6 @@
+record_id,object_group,feature_type,craft_stage,place_name,evidence_status
+LJ-001,良渚玉器,主体器物结构,,,visible_title_and_drawing
+LJ-002,良渚玉器,纹样与局部特征,,,visible_callouts
+LJ-003,器形类别,器形剪影,,,visible_silhouette
+LJ-004,工艺,制作步骤,sequence_visible,,sequence_visible
+LJ-005,文化语境,分布示意,,待核,low_resolution_unreadable
