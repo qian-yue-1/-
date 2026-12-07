@@ -1,0 +1,6 @@
+record_id,section,entity_or_relation,temporal_marker,spatial_or_network_marker,evidence_status
+MWP-001,subject,La mujer de los perros,,,visible_title
+MWP-002,object_catalog,dog silhouettes and labels,,,visible_silhouette
+MWP-003,network,relationship nodes and links,,,visible_network
+MWP-004,timeline,historical periods,year_labels_unreadable,,timeline_visible
+MWP-005,catalog_matrix,images and category labels,,,visible_matrix
