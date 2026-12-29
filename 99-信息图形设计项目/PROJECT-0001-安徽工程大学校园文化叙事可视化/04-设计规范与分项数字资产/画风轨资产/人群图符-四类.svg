@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200">
+<rect width="760" height="200" fill="#F9E2D6"/>
+<g fill="none" stroke="#8C1F28" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 86 L96 62 L152 86 L96 110 Z"/><path d="M62 96 V120 Q96 138 130 120 V96"/><path d="M152 86 V116"/>
+<path d="M210 62 H268 V132 H210 Z"/><path d="M210 62 Q239 74 268 62"/><path d="M300 96 m -22 0 a 22 22 0 1 0 44 0 a 22 22 0 1 0 -44 0"/><path d="M317 113 L340 136"/>
+<rect x="378" y="60" width="76" height="72" rx="6"/><circle cx="416" cy="88" r="12"/><path d="M398 116 Q416 104 434 116"/>
+<path d="M540 96 L566 82 L596 96"/><path d="M566 82 V60"/><path d="M540 96 L540 124"/><path d="M596 96 L596 124"/><path d="M556 116 L576 106 L596 116"/>
+</g>
+<g font-family="Noto Sans SC" font-size="15" fill="#2A2420">
+<text x="96" y="172" text-anchor="middle">本科</text>
+<text x="264" y="172" text-anchor="middle">研究生</text>
+<text x="432" y="172" text-anchor="middle">教职工</text>
+<text x="600" y="172" text-anchor="middle">校友</text>
+</g>
+<text x="14" y="192" font-family="Noto Sans SC" font-size="11" fill="#685C54">线稿图符，主色 #8C1F28，可整体改色；用于 ④ 人群区块，一图标 ≈ 2000 人。</text>
+</svg>
